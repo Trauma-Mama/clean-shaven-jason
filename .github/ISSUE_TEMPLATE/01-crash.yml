@@ -1,0 +1,55 @@
+name: Crash or freeze
+description: Report a crash, freeze or startup failure.
+title: "[Crash] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Keep save files, full logs, crash dumps, game files and account details private. Remove usernames and local paths before posting.
+        [Check supported builds](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md) · [Troubleshoot](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md)
+  - type: input
+    id: versions
+    attributes:
+      label: Clean-Shaven Jason, VISE and game versions
+      description: Use unknown for a version you cannot check.
+      placeholder: 0.1.0-beta.1, VISE 0.6.0, Series X 1.0.2.1
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Runner, version and installation method
+      placeholder: VODKA 0.7.5, official Windows ZIP
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: When did the failure occur?
+      options:
+        - At startup
+        - While loading a save
+        - During gameplay
+        - During a cutscene or character switch
+        - While exiting
+        - Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What happened just before the failure?
+      description: Include the steps, any short error message and how often the failure happens.
+    validations:
+      required: true
+  - type: textarea
+    id: isolation
+    attributes:
+      label: What happens without the plugin?
+      description: If you checked, describe the result after removing the two plugin files and restarting. List any other appearance plugins in use.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional redacted log excerpt
+      description: Include only a few relevant lines containing CSJ or CleanShavenJason.
+      render: text

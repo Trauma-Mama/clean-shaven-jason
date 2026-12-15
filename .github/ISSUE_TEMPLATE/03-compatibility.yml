@@ -1,0 +1,47 @@
+name: Build compatibility request
+description: Request support for a runner, game build or VISE release.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Keep save files, full logs, crash dumps, game files and account details private. Remove usernames and local paths before posting.
+        [Check supported builds](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md) · [Troubleshoot](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md)
+  - type: input
+    id: versions
+    attributes:
+      label: Clean-Shaven Jason, VISE and game versions
+      description: Use unknown for a version you cannot check.
+      placeholder: 0.1.0-beta.1, VISE 0.6.0, Series X 1.0.2.1
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Runner, version and installation method
+      placeholder: VODKA 0.7.5, official Windows ZIP
+    validations:
+      required: true
+  - type: input
+    id: upstream
+    attributes:
+      label: Where is the runner release or source?
+      description: A public upstream URL helps identify the build. Leave this blank for a private build.
+  - type: input
+    id: hash
+    attributes:
+      label: Runner executable SHA-256
+      description: If available, paste just the hexadecimal hash. The installation guide explains how to find it.
+  - type: textarea
+    id: request
+    attributes:
+      label: Which setup would you like to use?
+      description: Describe the requested configuration and, if tested, the steps you took and what happened. Please leave compatibility checks in place.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional redacted log excerpt
+      description: Include only a few relevant lines containing CSJ or CleanShavenJason.
+      render: text

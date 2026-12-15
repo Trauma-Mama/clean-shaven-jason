@@ -1,0 +1,47 @@
+name: Performance issue
+description: Report stutters, frame drops or repeated appearance refreshes.
+title: "[Performance] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Keep save files, full logs, crash dumps, game files and account details private. Remove usernames and local paths before posting.
+        [Check supported builds](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md) · [Troubleshoot](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md)
+  - type: input
+    id: versions
+    attributes:
+      label: Clean-Shaven Jason, VISE and game versions
+      description: Use unknown for a version you cannot check.
+      placeholder: 0.1.0-beta.1, VISE 0.6.0, Series X 1.0.2.1
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Runner, version and installation method
+      placeholder: VODKA 0.7.5, official Windows ZIP
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: CPU, graphics card and display settings
+      description: Include resolution, upscaling and frame generation if known.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: When does the hitch or slowdown occur?
+      description: Include the steps and how often it happens. Mention loading, outfit changes and whether it continues with a stationary camera.
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: How does the same scene behave with shaving disabled?
+      description: If tested, compare the same settings and view after restarting and loading the save. Include frame times or FPS if available.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional redacted log excerpt
+      description: Include only a few relevant lines containing CSJ or CleanShavenJason.
+      render: text

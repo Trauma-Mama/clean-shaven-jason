@@ -1,0 +1,47 @@
+name: Appearance or texture issue
+description: Report a change to skin, hair, brows, clothing or another feature.
+title: "[Appearance] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Keep save files, full logs, crash dumps, game files and account details private. Remove usernames and local paths before posting.
+        [Check supported builds](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md) · [Troubleshoot](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md)
+  - type: input
+    id: versions
+    attributes:
+      label: Clean-Shaven Jason, VISE and game versions
+      description: Use unknown for a version you cannot check.
+      placeholder: 0.1.0-beta.1, VISE 0.6.0, Series X 1.0.2.1
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Runner, version and installation method
+      placeholder: VODKA 0.7.5, official Windows ZIP
+    validations:
+      required: true
+  - type: input
+    id: style
+    attributes:
+      label: Which facial hairstyle and haircut were selected?
+      placeholder: Chevron Mustache and Crew Cut
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What did you see, and what did you expect?
+      description: Include your steps, camera angle, lighting and whether this happened in free roam, a mirror or a cutscene. Describe visible strands separately from shadow.
+    validations:
+      required: true
+  - type: textarea
+    id: reload
+    attributes:
+      label: Did it change after leaving the scene or reloading?
+      description: Mention other appearance mods, if any. Only share screenshots that are free of personal details and spoilers.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional redacted log excerpt
+      description: Include only a few relevant lines containing CSJ or CleanShavenJason.
+      render: text

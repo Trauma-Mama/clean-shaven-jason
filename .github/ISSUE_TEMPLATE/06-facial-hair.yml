@@ -1,0 +1,55 @@
+name: Facial hair returns or stays visible
+description: Report a missed style or a shave that wears off.
+title: "[Facial hair] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Remove private information. Keep full logs, saves, game files and account details off the issue tracker.
+        [Check supported builds](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md) · [Troubleshoot](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md)
+  - type: input
+    id: versions
+    attributes:
+      label: Clean-Shaven Jason, VISE and game versions
+      placeholder: 0.1.0-beta.1, VISE 0.6.0, Series X 1.0.2.1
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Runner, version and installation method
+      placeholder: VODKA 0.7.5, official Windows ZIP
+    validations:
+      required: true
+  - type: input
+    id: style
+    attributes:
+      label: What facial hairstyle is selected?
+      description: Include the in-game name or enter unknown.
+    validations:
+      required: true
+  - type: dropdown
+    id: timing
+    attributes:
+      label: What happened?
+      options:
+        - The style never disappeared
+        - The style came back after a shave
+        - Visible only in a cinematic
+        - Only a shadow or short stubble remains
+        - Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Mention any outfit change, haircut, mission, character switch or reload. What did you see in daylight?
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional redacted log excerpt
+      description: Include only a few relevant lines containing CSJ or CleanShavenJason.
+      render: text

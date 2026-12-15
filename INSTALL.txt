@@ -1,0 +1,52 @@
+CLEAN-SHAVEN JASON  |  INSTALLATION
+
+Before you start
+
+Use Windows x64, GTA VI Series X 1.0.2.1 and VODKA 0.7.5 in offline
+Story Mode. This beta checks the exact vodka.exe build. Compare yours
+with the supported builds at
+https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md
+
+Close the game, keep a separate backup of your story saves and locate
+the folder containing the vodka.exe you actually run. If you use a
+launcher, follow its selected runner to the executable.
+
+Install VISE once
+
+Already using VISE 0.6.0 with that runner? Skip to the two-file install.
+
+Otherwise get VISE-Runner-Bundle-0.6.0-windows-x64.zip from
+https://github.com/letilav0/VISE/releases/tag/v0.6.0
+
+Extract that archive separately. Run Install-VISE.cmd, select the VODKA
+runner folder and choose None when asked about trainers if you only want
+the shave. Check the installation with a normal Story Mode launch, then
+exit the game.
+
+Two-file install
+
+1. Extract the Clean-Shaven Jason ZIP to a temporary folder.
+2. Open its plugins folder. Copy just these two files together into the
+   active VISE plugins folder. By default it sits beside vodka.exe.
+
+       plugins\CleanShavenJason.asi
+       plugins\CleanShavenJason.ini
+
+   If vise.ini defines plugins_dir, use that folder instead. Avoid a
+   nested plugins\plugins folder. Back up any older copies before updating.
+3. Launch VODKA as usual, load Story Mode and let gameplay settle with
+   Jason in view. The shave applies automatically. No hotkey is needed.
+
+Settings and removal
+
+To disable, close the game and set Enabled=0 in CleanShavenJason.ini.
+To uninstall, close the game and remove only the two files listed above.
+Keep VISE and any other plugins in place. Restart and reload your save.
+
+The game can mark your old facial style unequipped in a save. In a test
+with the Chevron Mustache, disabling the shave and reloading restored
+the mustache. The next autosave restored its equipped flag. Keep your
+backup until you have checked your own character.
+
+Help
+https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md

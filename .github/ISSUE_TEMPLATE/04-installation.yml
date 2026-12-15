@@ -1,0 +1,55 @@
+name: Installation or removal problem
+description: Get help loading, updating, disabling or removing the plugin.
+title: "[Installation] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Keep save files, full logs, crash dumps, game files and account details private. Remove usernames and local paths before posting.
+        [Check supported builds](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md) · [Troubleshoot](https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md)
+  - type: input
+    id: versions
+    attributes:
+      label: Clean-Shaven Jason, VISE and game versions
+      description: Use unknown for a version you cannot check.
+      placeholder: 0.1.0-beta.1, VISE 0.6.0, Series X 1.0.2.1
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Runner, version and installation method
+      placeholder: VODKA 0.7.5, official Windows ZIP
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where did you run into trouble?
+      options:
+        - VISE setup
+        - First installation
+        - Updating
+        - Launch or plugin detection
+        - Disabling or removing the plugin
+        - Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What did you try and what happened?
+      description: Describe each step and any short error message. Use folder names relative to the runner, such as plugins, instead of personal paths.
+    validations:
+      required: true
+  - type: input
+    id: detection
+    attributes:
+      label: Does the latest vise.log mention CleanShavenJason.asi?
+      placeholder: Yes, no or no log found
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional redacted log excerpt
+      description: Include only a few relevant lines containing CSJ or CleanShavenJason.
+      render: text
