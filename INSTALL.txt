@@ -2,9 +2,13 @@ CLEAN-SHAVEN JASON  |  INSTALLATION
 
 Before you start
 
-Use Windows x64, GTA VI Series X 1.0.2.1 and VODKA 0.7.5 in offline
-Story Mode. This beta checks the exact vodka.exe build. Compare yours
-with the supported builds at
+Make a manual save in a separate slot before installing. Keep it until
+you've checked Jason's appearance. Changing his haircut while the shave
+is active can make the clean-shaven look persist in later saves.
+
+Use Windows x64 and GTA VI Series X 1.0.2.1 in offline Story Mode. This
+beta supports two VODKA 0.7.5 executables, one from the official Windows
+ZIP and one built by Americas Launcher. Compare your vodka.exe hash at
 https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md
 
 Close the game, keep a separate backup of your story saves and locate
@@ -43,10 +47,26 @@ To disable, close the game and set Enabled=0 in CleanShavenJason.ini.
 To uninstall, close the game and remove only the two files listed above.
 Keep VISE and any other plugins in place. Restart and reload your save.
 
-The game can mark your old facial style unequipped in a save. In a test
-with the Chevron Mustache, disabling the shave and reloading restored
-the mustache. The next autosave restored its equipped flag. Keep your
-backup until you have checked your own character.
+Getting the old look back
+
+Disabling or removing the plugin stops future shaves. The game decides
+which appearance to save. We saw two outcomes with the Chevron Mustache.
+
+- With the Crew Cut unchanged, the game marked the mustache unequipped.
+  It returned when we reloaded the autosave with shaving off.
+- After we changed only the haircut to Buzz Cut at the mirror, Jason
+  stayed clean-shaven on reload with shaving off. The mustache was
+  still in his wardrobe.
+
+The home mirror only offers trims. Our mirror did not list the Chevron
+Mustache or a fully shaved option. To try restoring the Chevron without
+losing story progress, leave shaving off and check Facial Hair Style at
+a barber or salon. We have not verified that recovery on a modified save.
+
+Save your current progress in another slot before loading an earlier
+manual save. The earlier slot returns both the look and story progress
+to that point. A mirror preview can differ from Jason in free roam.
+To keep a beard you choose at a mirror or salon, turn shaving off first.
 
 Help
 https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md

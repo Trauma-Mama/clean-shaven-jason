@@ -32,7 +32,15 @@ Some cinematics use their own models. Check the same area in free roam. When rep
 
 ## I want my previous style back
 
-Disable the plugin and restart the game before loading the save. Changing a setting alone may leave the current model shaved until the next load. The game can temporarily mark a facial style unequipped. Check the face and then the next normal save. If it still looks wrong, preserve the backup and report the discrepancy.
+1. Keep your current progress in a separate save slot. Close the game, set `Enabled=0` or remove the two plugin files, then restart.
+2. Load the save and check Jason. When the Crew Cut stayed unchanged, the Chevron Mustache came back on reload and the next autosave marked it equipped again.
+3. If you changed his haircut at the mirror, the game may have saved a clean-shaven face. In our Buzz Cut test, the mustache stayed in the wardrobe but did not come back automatically. Our home mirror offered four trims starting with 5 O'Clock Shadow. It didn't offer Chevron Mustache.
+4. With shaving disabled, try **Facial Hair Style** at a barber or salon. A [player walkthrough](https://howtovideogame.com/gta-6-change-hair-beard/) lists the Chevron at Barnacle Beauties. We haven't tested that purchase on a save changed by this mod.
+5. If necessary, load the separate manual save from before the change with shaving disabled. This also returns the story to that save point.
+
+## The mirror shows a beard even though the mod says it was shaved
+
+The mirror can keep showing the selected style after the plugin removes it from Jason's live appearance. Leave the mirror and check again in free roam. To wear a beard, turn shaving off before choosing it. The plugin does not add a mirror tile or run a regrowth timer.
 
 ## I notice a hitch
 

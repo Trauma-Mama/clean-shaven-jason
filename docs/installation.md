@@ -4,7 +4,7 @@ Use the Windows x64 beta for **offline Story Mode**. Start with a working copy o
 
 ## 1. Find your runner
 
-Close the game and back up your story saves. Keep the backup separate until you have checked the result and tested a reload.
+Make a separate manual save, close the game and back up your story saves. Keep that copy outside the active folder. Take another manual save before changing Jason's look at a mirror. A haircut can save the shaved face along with the new hair.
 
 Locate the folder containing the `vodka.exe` that actually starts the game. If you use Americas Launcher, follow its selected VODKA build to the executable. The folder may end in `target\release`. The launcher itself can live somewhere else.
 
@@ -63,6 +63,6 @@ Edit `CleanShavenJason.ini` alongside the plugin. Keep the `[CleanShavenJason]` 
 
 Close the game. For an update, back up the old pair outside the plugin directory, install the new pair and reapply any desired settings. For removal, delete **only** `CleanShavenJason.asi` and `CleanShavenJason.ini`. Keep VISE, its configuration and other mods intact. Restart and reload your save.
 
-The game can mark the old facial style unequipped when it saves. In a test with the Chevron Mustache, reloading with shaving inactive restored the original appearance, and a subsequent autosave restored the equipped flag. Check your own save before discarding its backup.
+Turning the plugin off stops it from shaving Jason again. GTA VI may still have saved the shave. In our original Crew Cut test, the Chevron Mustache returned when we reloaded with the plugin off. After a haircut change at the mirror, the Buzz Cut and the shave both persisted. [How to get the previous style back](troubleshooting.md#i-want-my-previous-style-back).
 
 [Help with common problems](troubleshooting.md) · [Supported builds](compatibility.md)

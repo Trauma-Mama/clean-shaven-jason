@@ -5,13 +5,14 @@ This unofficial plugin removes Jason's supported beard and mustache pieces
 while keeping his chosen haircut and skin detail. A natural shadow can remain
 in close-ups. Some cinematics use a separate character model.
 
-Start with INSTALL.txt. The beta needs VISE 0.6.0, GTA VI Series X 1.0.2.1
-and a listed VODKA 0.7.5 build. The game can mark a facial style unequipped
-when you save. Keep a backup of your story saves.
+Keep a separate manual save before installing or changing Jason's look.
+The game can save the shave when you change his haircut. Setting Enabled=0
+in CleanShavenJason.ini stops future shaves. To recover the original look,
+you may need to load that earlier save with shaving off.
 
-Only the two files in plugins belong in your VISE plugins folder.
-To turn the shave off, set Enabled=0 in CleanShavenJason.ini, restart the
-game and reload your save.
+Start with INSTALL.txt. The beta needs VISE 0.6.0, GTA VI Series X 1.0.2.1
+and one of two supported VODKA 0.7.5 executables. Copy only the two files
+from the ZIP's plugins folder into your VISE plugins folder.
 
 Project and support
 https://github.com/Trauma-Mama/clean-shaven-jason
