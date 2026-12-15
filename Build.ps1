@@ -36,14 +36,13 @@ if ($LASTEXITCODE) { throw 'Compilation failed.' }
 ctest --test-dir $build -C Release --no-tests=error --output-on-failure
 if ($LASTEXITCODE) { throw 'Tests failed.' }
 
-# Only these seven regular files can enter a release. Do not zip an output folder.
+# Only these six regular files can enter a release. Do not zip an output folder.
 $version = (Get-Content -LiteralPath (Join-Path $build 'version.txt') -Raw).Trim()
 if ($version -cnotmatch '^\d+\.\d+\.\d+(?:-[a-z]+\.\d+)?$') { throw 'Invalid project version.' }
-$name = "Clean-Shaven-Jason-v$version-Windows-x64.zip"
+$name = "Clean-Shaven-Jason-Mirror-v$version-Windows-x64.zip"
 $archive = Join-Path $work $name
 $inputs = [ordered]@{
-    'plugins/CleanShavenJason.asi' = Join-Path $build 'Release\CleanShavenJason.asi'
-    'plugins/CleanShavenJason.ini' = Join-Path $PSScriptRoot 'CleanShavenJason.ini'
+    'plugins/MirrorShave.asi' = Join-Path $build 'Release\MirrorShave.asi'
 }
 foreach ($doc in 'README.txt', 'INSTALL.txt', 'CHANGELOG.md', 'LICENSE', 'THIRD-PARTY-NOTICES.txt') {
     $inputs[$doc] = Join-Path $PSScriptRoot $doc

@@ -1,71 +1,42 @@
 # Clean-Shaven Jason
 
-Give Jason Duval a fresh shave in *Grand Theft Auto VI* while keeping the haircut you picked. This free VISE plugin removes supported mustache and beard pieces in offline Story Mode. It leaves his eyebrows, hair color, skin detail and clothes alone.
+Shave Jason at his bathroom mirror in *Grand Theft Auto VI*. Keep his haircut, save the clean look, and change it whenever you apply another facial hair style.
 
-**Windows 10/11 x64** · **VODKA 0.7.5** · **Series X 1.0.2.1** · **VISE 0.6.0**
+**Offline Story Mode** · Windows x64 · Series X 1.0.2.1 · VISE 0.6.0 · [Two exact VODKA 0.7.5 builds](docs/compatibility.md)
 
-[**Download the Windows beta ZIP**](https://github.com/Trauma-Mama/clean-shaven-jason/releases/download/v0.1.0-beta.1/Clean-Shaven-Jason-v0.1.0-beta.1-Windows-x64.zip) · [SHA-256](https://github.com/Trauma-Mama/clean-shaven-jason/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) · [Release notes](https://github.com/Trauma-Mama/clean-shaven-jason/releases/tag/v0.1.0-beta.1)
+[**Download the Windows ZIP**](https://github.com/Trauma-Mama/clean-shaven-jason/releases/download/v0.2.0-alpha.2/Clean-Shaven-Jason-Mirror-v0.2.0-alpha.2-Windows-x64.zip) · [Checksums](https://github.com/Trauma-Mama/clean-shaven-jason/releases/download/v0.2.0-alpha.2/SHA256SUMS.txt) · [Release notes](https://github.com/Trauma-Mama/clean-shaven-jason/releases/tag/v0.2.0-alpha.2) · [Installation](docs/installation.md)
 
-| Before · Chevron Mustache | After · Clean-Shaven Jason |
+> **Alpha 2** — Check your runner before installing. Only the listed Americas Launcher executable has passed the full save and restart test. Make a separate manual save and back up your saves first.
+
+## At the mirror
+
+1. Play as Jason. Open the bathroom mirror in his first home and stay on the screen with **Hairstyle**, **Facial Hair Style** and **Body Hair**.
+2. Release the controls. Hold **X** on the controller or **Z** on the keyboard for about one second until **Shaved** appears. Release early to cancel.
+3. Exit the mirror and let a normal save complete. If the reflection looks unchanged, reopen the mirror. On reload, the plugin restores the clean face once Jason is playable.
+
+![Clean Shaven row under Body Hair at Jason’s mirror](docs/screenshots/mirror.jpg)
+
+*The row is a VISE overlay. This early mirror screenshot shows its position. The save reminder has since changed.*
+
+## Want the beard back?
+
+Apply another available style under **Facial Hair Style**, exit the mirror and save. Browsing or backing out keeps your shave. If the game still marks your old style as equipped, apply a different one first.
+
+| Chevron Mustache | After shaving |
 | :---: | :---: |
-| [![Jason wearing the Chevron Mustache in daylight](docs/screenshots/before.jpg)](docs/screenshots/before.jpg) | [![Jason after shaving, with his Crew Cut and natural skin detail](docs/screenshots/after.jpg)](docs/screenshots/after.jpg) |
+| ![Jason with the Chevron Mustache in daylight](docs/screenshots/before.jpg) | ![Jason without the mustache and with the same haircut](docs/screenshots/after.jpg) |
 
-*Select either image for the original 1440p capture. Both were taken in the same Story Mode session with a separate test camera. Jason moves slightly while idle.*
+*Earlier appearance comparison. Skin texture and natural shadow remain. The live persistence test used 5 O’Clock Shadow, Buzz Cut and Heavy Growth.*
 
-> [!IMPORTANT]
-> **Keep a separate manual save before installing or changing Jason's appearance.** Changing his haircut while shaved can save the shave too. Turning the plugin off stops future shaves. It cannot undo a saved change.
->
-> This beta recognizes [two specific VODKA builds](docs/compatibility.md). Check yours before installing.
+## Before you play
 
-## Install in two files
+- [Check your VODKA build](docs/compatibility.md). A rebuild can change the executable even if the version number stays the same.
+- Install **only** `MirrorShave.asi` in the active VISE plugins folder. Remove the old automatic-shave plugin first. No INI or trainer is needed.
+- The choice belongs to the full story save. An earlier save has its own choice. The plugin never forces a save. Removing it stops future restorations. A saved appearance change can remain, especially after a haircut.
+- This alpha recognizes one bathroom mirror. Other homes, salons and online play are outside its scope.
 
-1. Close the game and **back up your story saves**. Keep a copy outside your active save folder.
-2. If you need [VISE 0.6.0](https://github.com/letilav0/VISE/releases/tag/v0.6.0), install the Windows runner bundle beside the `vodka.exe` you use. Choose **None** for the trainer if you only want the shave.
-3. Extract the mod ZIP. Copy `CleanShavenJason.asi` and `CleanShavenJason.ini` from its `plugins` folder into your VISE plugins folder.
-4. Load Story Mode and give Jason a few seconds to settle into the scene. The shave happens automatically. Check it in daylight or at a mirror.
+[Get help](docs/troubleshooting.md) · [Request a build check](https://github.com/Trauma-Mama/clean-shaven-jason/issues/new?template=03-compatibility.yml) · [Report a bug](https://github.com/Trauma-Mama/clean-shaven-jason/issues/new/choose) · [Build and test](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
 
-[Step-by-step setup and checksum check](docs/installation.md) · [Troubleshooting](docs/troubleshooting.md) · [Report a problem or request another build](https://github.com/Trauma-Mama/clean-shaven-jason/issues/new/choose)
+Created by **Trauma-Mama** with development assistance from **OpenAI Codex**. Thanks to [VISE](https://github.com/letilav0/VISE) and [Kerosene](https://github.com/ACDevkit/Kerosene). [MIT license](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
 
-## What changes in the game?
-
-The plugin waits for a stable Jason model. It removes only pieces in the beard, alternate beard and proxy beard categories. It checks the result and watches for facial hair returning after a load or outfit change. When playing as Lucia, only a separately identified Jason can qualify.
-
-- A soft shadow can remain on his upper lip or jaw. The separate stubble layer, skin texture and tint layers stay in place.
-- The plugin pauses during character switches, fades and detected cutscenes. Cinematics and mission outfits can use their own character models.
-- An open mirror can keep showing the selected beard. Check Jason in free roam. This beta adds no menu entries or regrowth timer.
-- The plugin runs inside VISE. It has no menu, hotkey, telemetry, network service or separate background app.
-
-### How do I bring his facial hair back?
-
-Close the game. Set `Enabled=0` in the INI or remove just the two plugin files. Restart and reload your save. Leave VISE and your other mods in place.
-
-The plugin never opens your save files. **GTA VI can save the way Jason looks.** When we kept the Crew Cut, the Chevron Mustache returned on reload with shaving disabled. When we switched to a Buzz Cut at the mirror, the shaved face persisted after reload. The mustache stayed in the wardrobe. Keep your current progress in another slot before loading an earlier manual save. [Recovery steps](docs/troubleshooting.md#i-want-my-previous-style-back).
-
-### Can I change how it works?
-
-Edit `CleanShavenJason.ini` beside the ASI. The supplied defaults suit normal play.
-
-| Option | Default | Effect |
-| --- | --- | --- |
-| `Enabled` | `1` | Use `0` to stop future removals. |
-| `PreviewOnly` | `0` | Use `1` to check the model without removing anything. |
-| `Diagnostics` | `0` | Use `1` for more detail in the local `vise.log`. |
-| `PollMs` | `300` | Time between checks in milliseconds, limited to 200–2000. |
-
-### Will it affect frame rate?
-
-The plugin checks about three times a second. We saw one removal per initial shave and no repeated rebuilds while standing still. In two short tests on an RTX 4080, averages were 1.1 and 1.9 FPS lower with monitoring on. No measured frame exceeded 37 ms. The tests were too short to isolate the cause or predict performance during missions. [See the measurements and limits](docs/compatibility.md#frame-times).
-
-### What if VODKA updates?
-
-The plugin recognizes two exact executable hashes. A new or rebuilt executable can leave the plugin inactive even when the version number looks familiar. [Compare your hash](docs/compatibility.md) and [request compatibility](https://github.com/Trauma-Mama/clean-shaven-jason/issues/new?template=03-compatibility.yml) if needed.
-
-## Source and credits
-
-[Build and test from source](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
-
-- **Trauma-Mama** — concept, visual direction, testing and release management.
-- **OpenAI Codex** — AI-assisted research, C++ development, debugging and tests.
-- **[VISE](https://github.com/letilav0/VISE) and [Kerosene](https://github.com/ACDevkit/Kerosene) contributors** — plugin framework and character appearance research.
-
-An unofficial, noncommercial fan project for offline single-player use. No affiliation with or endorsement by Rockstar Games or Take-Two Interactive. The mod package contains no game assets, runner or VISE runtime.
+Free, unofficial and unaffiliated with Rockstar Games or Take-Two Interactive. The Windows ZIP contains the plugin and documentation only. Game content and trademarks belong to their respective owners.

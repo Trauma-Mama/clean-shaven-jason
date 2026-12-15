@@ -1,26 +1,22 @@
-# Contributing
+# Build and test
 
-[Search existing reports](https://github.com/Trauma-Mama/clean-shaven-jason/issues) before opening a new one. A repeatable test case, a clear installer correction or a compatibility report is welcome. Please use the [issue forms](https://github.com/Trauma-Mama/clean-shaven-jason/issues/new/choose) and keep personal data, saves, game files and full logs private.
-
-## Build and test locally
-
-Use Windows x64, PowerShell 7.2 or newer, CMake 3.24 or newer, Visual Studio 2022 with the MSVC x64 C++ build tools, and a Windows SDK. Run the following at the root of a clean checkout.
+Use 64-bit Windows, Visual Studio 2022 with Desktop development with C++, CMake 3.24 or newer and PowerShell 7.2 or newer. From the repository root run
 
 ```powershell
-.\Build.ps1
+pwsh -NoProfile -File .\Build.ps1
 ```
 
-The script checks the pinned SDK archive, builds the plugin, runs CTest and stages the ZIP and checksum file in `dist`. For an offline build, download the Windows developer SDK archive from [VISE 0.6.0](https://github.com/letilav0/VISE/releases/tag/v0.6.0) ahead of time. Pass its local path to the build.
+The script downloads the pinned VISE 0.6.0 developer SDK, verifies its SHA-256, builds Release, runs CTest and validates the six-file Windows archive. To build offline pass `-SdkArchive` and the path of the matching SDK ZIP. The output is in `dist`. The tests use a simulated host and require no game files.
 
-```powershell
-.\Build.ps1 -SdkArchive .\VISE-Developer-SDK-0.6.0-windows-x64.zip
-```
+## Checking a new runner
 
-## Before submitting
+1. Record the runner’s public origin, version, SHA-256, VISE release and game build. Compare the [supported builds](docs/compatibility.md) first.
+2. Check that VISE still provides the same tick, input, overlay and save APIs. Check the game build and appearance layout. A matching version string alone is insufficient.
+3. In a private development copy, test a candidate hash only after reviewing compatibility. Retain the existing identity and game checks. Run both test suites. Never ship a wildcard or disable validation.
+4. On a backed-up offline test profile, load an unmarked save as Jason. Confirm no automatic change. At the supported mirror hold X, verify the haircut and other components, exit, save and fully restart. Verify one restore if the game loaded the old beard.
+5. Browse and cancel without losing the shave. Apply another available style, save and fully restart. Confirm the chosen beard remains through another autosave. Check a second slot independently, the keyboard control and a manual save if available.
+6. Compare the packaged ASI to the live-tested build. Record the scope of the tests in the compatibility table. Keep untested combinations explicit.
 
-- Keep changes focused. Explain the player-visible effect, any compatibility assumptions and the checks you ran. Distinguish simulated tests from live game observations.
-- Add a regression case for changed behavior. Keep identity, model and compatibility checks intact. Preserve haircuts, tint layers, unrelated appearance pieces and other characters.
-- For live checks, use an isolated offline runner and a backup save. Test the packaged plugin, compare the same scene before and after, then disable it and reload. Check for unintended changes after the next autosave.
-- For a proposed runner build, include its public source or release URL, version and executable SHA-256. Confirm the actual appearance and rollback behavior before proposing a change to supported builds.
-- Keep the public package limited to the two plugin files and project documentation. Exclude game assets, SDK binaries, test tools and private files from commits. Credit and license any third-party material you use.
-- Open a pull request with a short summary, test results and remaining limitations. Include only screenshots you can share, with personal details removed.
+## Reports and changes
+
+Use the [issue forms](https://github.com/Trauma-Mama/clean-shaven-jason/issues/new/choose). Share concise steps, versions and redacted output. Leave out game assets, binaries, saves, profile data, crash dumps and private paths. Keep patches focused and include a regression test when possible. Respect the [license](LICENSE) and [notices](THIRD-PARTY-NOTICES.txt).

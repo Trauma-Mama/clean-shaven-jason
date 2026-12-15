@@ -11,14 +11,14 @@ body:
     id: versions
     attributes:
       label: Clean-Shaven Jason, VISE and game versions
-      placeholder: 0.1.0-beta.1, VISE 0.6.0, Series X 1.0.2.1
+      placeholder: 0.2.0-alpha.2, VISE 0.6.0, Series X 1.0.2.1
     validations:
       required: true
   - type: input
     id: runner
     attributes:
       label: Runner, version and installation method
-      placeholder: VODKA 0.7.5, official Windows ZIP
+      placeholder: VODKA 0.7.5, Americas Launcher
     validations:
       required: true
   - type: input
@@ -44,12 +44,12 @@ body:
     id: steps
     attributes:
       label: How can we reproduce it?
-      description: Mention any outfit change, haircut, mission, character switch or reload. What did you see in daylight?
+      description: Which mirror did you use? Mention Shaved, a completed save, reloading, haircuts and any other style you applied.
     validations:
       required: true
   - type: textarea
     id: diagnostics
     attributes:
       label: Optional redacted log excerpt
-      description: Include only a few relevant lines containing CSJ or CleanShavenJason.
+      description: Include only a few relevant lines containing MirrorShave, Mirror or save blob.
       render: text

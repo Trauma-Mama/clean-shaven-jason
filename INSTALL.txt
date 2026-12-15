@@ -1,72 +1,29 @@
-CLEAN-SHAVEN JASON  |  INSTALLATION
+CLEAN-SHAVEN JASON   /   MIRROR     |     0.2.0-alpha.2
 
-Before you start
+Offline Story Mode on Windows x64. Make a separate manual save. Keep a backup
+of the entire save folder outside the active profile before trying the mod.
 
-Make a manual save in a separate slot before installing. Keep it until
-you've checked Jason's appearance. Changing his haircut while the shave
-is active can make the clean-shaven look persist in later saves.
+1. Close the game. Find the folder of the vodka.exe you actually start.
+   Check the executable SHA-256 against the list below. An update or custom
+   rebuild can change it. An unknown executable leaves the mod inactive.
+2. Use Series X 1.0.2.1 and VISE 0.6.0 with HUD, keyboard and save support.
+   The official VISE 0.6.0 Windows runner bundle is available separately.
+   https://github.com/letilav0/VISE/releases/tag/v0.6.0
+3. Move any previous MirrorShave.asi, CleanShavenJason.asi and its INI to a
+   backup outside plugins. Keep other plugins. Copy plugins/MirrorShave.asi
+   into the active VISE plugins folder. No INI or trainer is required.
+4. Run Story Mode as Jason. Read README.txt for the mirror controls.
+   On older saves choose Clean Shaven once, then let a normal save complete.
+5. To stop, apply another available facial hair style at the mirror and save.
+   To uninstall, close the game and move MirrorShave.asi out of plugins.
+   Past appearance changes can remain, especially after haircuts. Restore your
+   earlier manual save if necessary. Keep your newer progress in another slot.
 
-Use Windows x64 and GTA VI Series X 1.0.2.1 in offline Story Mode. This
-beta supports two VODKA 0.7.5 executables, one from the official Windows
-ZIP and one built by Americas Launcher. Compare your vodka.exe hash at
-https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/compatibility.md
+VODKA 0.7.5 / Americas Launcher / live mirror and autosave tests passed
+4F83A0EDE5CAF7FC022D705E5DD2AB1C8E8C3CE5850FE471EC20A373B245A629
 
-Close the game, keep a separate backup of your story saves and locate
-the folder containing the vodka.exe you actually run. If you use a
-launcher, follow its selected runner to the executable.
+VODKA 0.7.5 / official Windows build / earlier removal test only
+515E2AF1BBC04FD883DA3E09D1CADDBEEA08D98D00512F2847443D778A55262D
 
-Install VISE once
-
-Already using VISE 0.6.0 with that runner? Skip to the two-file install.
-
-Otherwise get VISE-Runner-Bundle-0.6.0-windows-x64.zip from
-https://github.com/letilav0/VISE/releases/tag/v0.6.0
-
-Extract that archive separately. Run Install-VISE.cmd, select the VODKA
-runner folder and choose None when asked about trainers if you only want
-the shave. Check the installation with a normal Story Mode launch, then
-exit the game.
-
-Two-file install
-
-1. Extract the Clean-Shaven Jason ZIP to a temporary folder.
-2. Open its plugins folder. Copy just these two files together into the
-   active VISE plugins folder. By default it sits beside vodka.exe.
-
-       plugins\CleanShavenJason.asi
-       plugins\CleanShavenJason.ini
-
-   If vise.ini defines plugins_dir, use that folder instead. Avoid a
-   nested plugins\plugins folder. Back up any older copies before updating.
-3. Launch VODKA as usual, load Story Mode and let gameplay settle with
-   Jason in view. The shave applies automatically. No hotkey is needed.
-
-Settings and removal
-
-To disable, close the game and set Enabled=0 in CleanShavenJason.ini.
-To uninstall, close the game and remove only the two files listed above.
-Keep VISE and any other plugins in place. Restart and reload your save.
-
-Getting the old look back
-
-Disabling or removing the plugin stops future shaves. The game decides
-which appearance to save. We saw two outcomes with the Chevron Mustache.
-
-- With the Crew Cut unchanged, the game marked the mustache unequipped.
-  It returned when we reloaded the autosave with shaving off.
-- After we changed only the haircut to Buzz Cut at the mirror, Jason
-  stayed clean-shaven on reload with shaving off. The mustache was
-  still in his wardrobe.
-
-The home mirror only offers trims. Our mirror did not list the Chevron
-Mustache or a fully shaved option. To try restoring the Chevron without
-losing story progress, leave shaving off and check Facial Hair Style at
-a barber or salon. We have not verified that recovery on a modified save.
-
-Save your current progress in another slot before loading an earlier
-manual save. The earlier slot returns both the look and story progress
-to that point. A mirror preview can differ from Jason in free roam.
-To keep a beard you choose at a mirror or salon, turn shaving off first.
-
-Help
-https://github.com/Trauma-Mama/clean-shaven-jason/blob/main/docs/troubleshooting.md
+Full instructions and known limits
+https://github.com/Trauma-Mama/clean-shaven-jason/blob/v0.2.0-alpha.2/docs/installation.md

@@ -1,21 +1,14 @@
-CLEAN-SHAVEN JASON
-0.1.0-beta.1  |  Windows x64  |  Offline Story Mode
+CLEAN-SHAVEN JASON   /   MIRROR
+Windows x64    0.2.0-alpha.2    Offline Story Mode
 
-This unofficial plugin removes Jason's supported beard and mustache pieces
-while keeping his chosen haircut and skin detail. A natural shadow can remain
-in close-ups. Some cinematics use a separate character model.
+1. Load a story save and play as Jason. At the bathroom mirror in his starting home, stay on the main menu. Release all controls, then hold controller X or keyboard Z for about one second. Release early to cancel.
+2. Wait for Shaved, then back out. Reopen the mirror if you want to refresh the reflection. Let the game finish saving or make a normal manual save. Keep a separate backup.
+3. Reload that save with the plugin active. Once Jason is playable, the plugin can remove the stubble restored by the game. His haircut is left alone. A brief patch of stubble during loading is possible.
+4. To stop, apply a different available style under Facial Hair Style in the same mirror, back out and save again. Previewing or backing out without applying leaves the shave active. The mirror can still mark the previous style as equipped. If you want that style again, first apply a different available style, then return to the one you want. If you load an earlier clean save, the choice on that save applies again.
 
-Keep a separate manual save before installing or changing Jason's look.
-The game can save the shave when you change his haircut. Setting Enabled=0
-in CleanShavenJason.ini stops future shaves. To recover the original look,
-you may need to load that earlier save with shaving off.
+The plugin uses VISE story-save data. The small setting travels with the whole save container when the game saves it successfully. It does not travel with the game data file alone. A shave from an older version has no setting. Make the choice once with this version. The plugin does not edit old saves, force a save, or use a global setting. Disabling the plugin stops restoration. An older manual save is the safest rollback.
 
-Start with INSTALL.txt. The beta needs VISE 0.6.0, GTA VI Series X 1.0.2.1
-and one of two supported VODKA 0.7.5 executables. Copy only the two files
-from the ZIP's plugins folder into your VISE plugins folder.
-
-Project and support
-https://github.com/Trauma-Mama/clean-shaven-jason
+This alpha supports one measured home mirror. It uses an overlay and a dedicated hold action. The stock controls and mouse clicks still operate the original menu. No haircut, growth timer, shop or online features. If Save unavailable appears, load a story save with VISE save data enabled. An unreadable or newer marker is left alone. Look in vise.log for Mirror messages. A staged setting is pending until a successful normal save.
 
 Created by Trauma-Mama with development assistance from OpenAI Codex.
-See LICENSE and THIRD-PARTY-NOTICES.txt for licensing and credits.
+See INSTALL.txt, LICENSE and THIRD-PARTY-NOTICES.txt.

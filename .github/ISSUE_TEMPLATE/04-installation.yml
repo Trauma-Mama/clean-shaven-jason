@@ -12,14 +12,14 @@ body:
     attributes:
       label: Clean-Shaven Jason, VISE and game versions
       description: Use unknown for a version you cannot check.
-      placeholder: 0.1.0-beta.1, VISE 0.6.0, Series X 1.0.2.1
+      placeholder: 0.2.0-alpha.2, VISE 0.6.0, Series X 1.0.2.1
     validations:
       required: true
   - type: input
     id: runner
     attributes:
       label: Runner, version and installation method
-      placeholder: VODKA 0.7.5, official Windows ZIP
+      placeholder: VODKA 0.7.5, Americas Launcher
     validations:
       required: true
   - type: dropdown
@@ -45,11 +45,11 @@ body:
   - type: input
     id: detection
     attributes:
-      label: Does the latest vise.log mention CleanShavenJason.asi?
+      label: Does the latest vise.log mention MirrorShave.asi?
       placeholder: Yes, no or no log found
   - type: textarea
     id: diagnostics
     attributes:
       label: Optional redacted log excerpt
-      description: Include only a few relevant lines containing CSJ or CleanShavenJason.
+      description: Include only a few relevant lines containing MirrorShave, Mirror or save blob.
       render: text
